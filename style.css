@@ -1,0 +1,156 @@
+:root {
+  --accent: #0b4f6c;
+  --muted: #6b7280;
+  --bg: #f7fafc;
+  --card: #ffffff;
+  --radius: 12px;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 40px;
+  background: linear-gradient(180deg, #eef6fb 0%, var(--bg) 100%);
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+  -webkit-font-smoothing: antialiased;
+  font-size: 16px;
+}
+
+.container {
+  width: 950px;
+  max-width: 100%;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 28px rgba(2, 6, 23, 0.1);
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  overflow: hidden;
+}
+
+.main {
+  padding: 38px 40px;
+}
+
+.aside {
+  background: linear-gradient(180deg, rgba(11,79,108,0.06), rgba(11,79,108,0.02));
+  padding: 30px;
+  border-left: 1px solid rgba(11,79,108,0.08);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: var(--accent);
+}
+
+header .role {
+  margin: 6px 0 20px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.section h3 {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: 14px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.edu-item {
+  margin-bottom: 10px;
+}
+
+.edu-meta {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.skill-list li {
+  margin-bottom: 6px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.skill-chip {
+  background: rgba(11,79,108,0.08);
+  color: var(--accent);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.small {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.contact-row {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #111827;
+}
+
+.contact-row a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-download {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Адаптив */
+@media (max-width: 850px) {
+  body {
+    padding: 20px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .aside {
+    border-left: none;
+    border-top: 1px solid rgba(11,79,108,0.08);
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  .main {
+    padding: 24px;
+  }
+
+  .aside {
+    padding: 20px;
+  }
+
+  .btn-download {
+    width: 100%;
+  }
+}
